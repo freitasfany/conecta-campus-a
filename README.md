@@ -1,12 +1,12 @@
-##1TDSPA - ESTUDO SOBRE VERSIONAMENTO
+# 1TDSPA - ESTUDO SOBRE VERSIONAMENTO
 
-##CRIAÇÃO DE REPOSITÓRIOS
+# CRIAÇÃO DE REPOSITÓRIOS
 
-## Conecta Campus
+# Conecta Campus
 Guia acadêmico de serviços, ambientes e recursos de acessibilidade.
-## Situação do projeto
+# Situação do projeto
 Versão inicial em construção durante o primeiro semestre de ADS.
-## Autor
+# Autor
 Stéfany Maria Santana Freitas
 
 - Iniciando com a confecção do README.md
