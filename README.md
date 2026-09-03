@@ -2,7 +2,6 @@
 
 #CRIAÇÃO DE REPOSITÓRIOS
 
-
 ## Conecta Campus
 Guia acadêmico de serviços, ambientes e recursos de acessibilidade.
 ## Situação do projeto
